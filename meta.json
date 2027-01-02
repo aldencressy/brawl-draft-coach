@@ -1,0 +1,1183 @@
+{
+  "runs": [
+    {
+      "startedAt": "2026-12-12T08:49:18.652Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 55360,
+      "newGames": 33330,
+      "duplicateGames": 18201,
+      "belowMinRank": 190,
+      "tooOld": 3639,
+      "poolSize": 20000,
+      "poolTrimmed": 57037,
+      "errors": {
+        "520": 1,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-13T01:16:29.884Z",
+      "seconds": 375,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 51238,
+      "newGames": 30716,
+      "duplicateGames": 16279,
+      "belowMinRank": 114,
+      "tooOld": 4129,
+      "poolSize": 20000,
+      "poolTrimmed": 53209,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-13T14:33:50.564Z",
+      "seconds": 376,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 54814,
+      "newGames": 29866,
+      "duplicateGames": 22999,
+      "belowMinRank": 114,
+      "tooOld": 1835,
+      "poolSize": 20000,
+      "poolTrimmed": 55960,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-14T05:43:39.218Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 54642,
+      "newGames": 32560,
+      "duplicateGames": 18294,
+      "belowMinRank": 87,
+      "tooOld": 3701,
+      "poolSize": 20000,
+      "poolTrimmed": 54538,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-15T02:04:41.759Z",
+      "seconds": 377,
+      "logsFetched": 2996,
+      "logsEmpty": 0,
+      "logsFailed": 4,
+      "rankedEntries": 55328,
+      "newGames": 35717,
+      "duplicateGames": 15568,
+      "belowMinRank": 124,
+      "tooOld": 3919,
+      "poolSize": 20000,
+      "poolTrimmed": 56527,
+      "errors": {
+        "520": 4
+      }
+    },
+    {
+      "startedAt": "2026-12-15T21:48:45.933Z",
+      "seconds": 375,
+      "logsFetched": 2998,
+      "logsEmpty": 1,
+      "logsFailed": 1,
+      "rankedEntries": 55195,
+      "newGames": 33739,
+      "duplicateGames": 19922,
+      "belowMinRank": 156,
+      "tooOld": 1378,
+      "poolSize": 20000,
+      "poolTrimmed": 59440,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-16T09:53:01.071Z",
+      "seconds": 376,
+      "logsFetched": 2998,
+      "logsEmpty": 1,
+      "logsFailed": 1,
+      "rankedEntries": 53043,
+      "newGames": 20627,
+      "duplicateGames": 27562,
+      "belowMinRank": 163,
+      "tooOld": 4691,
+      "poolSize": 20000,
+      "poolTrimmed": 50095,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-16T19:57:05.407Z",
+      "seconds": 378,
+      "logsFetched": 2996,
+      "logsEmpty": 4,
+      "logsFailed": 0,
+      "rankedEntries": 37054,
+      "newGames": 316,
+      "duplicateGames": 34241,
+      "belowMinRank": 112,
+      "tooOld": 2385,
+      "poolSize": 20000,
+      "poolTrimmed": 33368,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-17T01:27:15.747Z",
+      "seconds": 377,
+      "logsFetched": 2999,
+      "logsEmpty": 1,
+      "logsFailed": 0,
+      "rankedEntries": 37139,
+      "newGames": 4099,
+      "duplicateGames": 25845,
+      "belowMinRank": 64,
+      "tooOld": 7131,
+      "poolSize": 20000,
+      "poolTrimmed": 25707,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-17T08:34:06.522Z",
+      "seconds": 375,
+      "logsFetched": 2994,
+      "logsEmpty": 6,
+      "logsFailed": 0,
+      "rankedEntries": 28319,
+      "newGames": 1319,
+      "duplicateGames": 23538,
+      "belowMinRank": 167,
+      "tooOld": 3295,
+      "poolSize": 20000,
+      "poolTrimmed": 22723,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-17T15:53:10.262Z",
+      "seconds": 376,
+      "logsFetched": 2994,
+      "logsEmpty": 5,
+      "logsFailed": 1,
+      "rankedEntries": 35168,
+      "newGames": 12796,
+      "duplicateGames": 19006,
+      "belowMinRank": 886,
+      "tooOld": 2480,
+      "poolSize": 20000,
+      "poolTrimmed": 33553,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-17T20:37:54.034Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 51072,
+      "newGames": 20278,
+      "duplicateGames": 27454,
+      "belowMinRank": 1426,
+      "tooOld": 1914,
+      "poolSize": 20000,
+      "poolTrimmed": 44228,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-18T00:45:13.671Z",
+      "seconds": 376,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 53400,
+      "newGames": 12925,
+      "duplicateGames": 31612,
+      "belowMinRank": 1479,
+      "tooOld": 7384,
+      "poolSize": 20000,
+      "poolTrimmed": 39367,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-18T06:43:54.575Z",
+      "seconds": 375,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 55579,
+      "newGames": 17200,
+      "duplicateGames": 33800,
+      "belowMinRank": 1813,
+      "tooOld": 2766,
+      "poolSize": 20000,
+      "poolTrimmed": 46059,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-18T13:59:30.339Z",
+      "seconds": 376,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 55936,
+      "newGames": 12839,
+      "duplicateGames": 39046,
+      "belowMinRank": 1677,
+      "tooOld": 2374,
+      "poolSize": 20000,
+      "poolTrimmed": 47819,
+      "errors": {
+        "520": 1,
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-18T18:59:46.735Z",
+      "seconds": 377,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 56043,
+      "newGames": 15969,
+      "duplicateGames": 36621,
+      "belowMinRank": 1536,
+      "tooOld": 1917,
+      "poolSize": 20000,
+      "poolTrimmed": 51993,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-18T22:52:13.012Z",
+      "seconds": 375,
+      "logsFetched": 2996,
+      "logsEmpty": 0,
+      "logsFailed": 4,
+      "rankedEntries": 56455,
+      "newGames": 13225,
+      "duplicateGames": 40039,
+      "belowMinRank": 1561,
+      "tooOld": 1630,
+      "poolSize": 20000,
+      "poolTrimmed": 52562,
+      "errors": {
+        "520": 2,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-19T02:17:39.214Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57028,
+      "newGames": 10409,
+      "duplicateGames": 40841,
+      "belowMinRank": 1473,
+      "tooOld": 4305,
+      "poolSize": 20000,
+      "poolTrimmed": 49686,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-19T09:23:26.219Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 56704,
+      "newGames": 18129,
+      "duplicateGames": 35801,
+      "belowMinRank": 1340,
+      "tooOld": 1434,
+      "poolSize": 20000,
+      "poolTrimmed": 53627,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-19T15:29:34.174Z",
+      "seconds": 377,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 56872,
+      "newGames": 13265,
+      "duplicateGames": 40975,
+      "belowMinRank": 1382,
+      "tooOld": 1250,
+      "poolSize": 20000,
+      "poolTrimmed": 54702,
+      "errors": {
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-19T19:52:33.885Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 56547,
+      "newGames": 14527,
+      "duplicateGames": 39721,
+      "belowMinRank": 1259,
+      "tooOld": 1040,
+      "poolSize": 20000,
+      "poolTrimmed": 56202,
+      "errors": {
+        "520": 2,
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-19T23:09:32.687Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57493,
+      "newGames": 11795,
+      "duplicateGames": 43508,
+      "belowMinRank": 1245,
+      "tooOld": 945,
+      "poolSize": 20000,
+      "poolTrimmed": 56308,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-20T01:58:46.882Z",
+      "seconds": 376,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 58158,
+      "newGames": 9300,
+      "duplicateGames": 43456,
+      "belowMinRank": 1090,
+      "tooOld": 4312,
+      "poolSize": 20000,
+      "poolTrimmed": 52067,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-20T08:20:07.277Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 58513,
+      "newGames": 15893,
+      "duplicateGames": 39400,
+      "belowMinRank": 1097,
+      "tooOld": 2123,
+      "poolSize": 20000,
+      "poolTrimmed": 55707,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-20T15:17:58.510Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 58686,
+      "newGames": 14716,
+      "duplicateGames": 41023,
+      "belowMinRank": 1112,
+      "tooOld": 1835,
+      "poolSize": 20000,
+      "poolTrimmed": 57291,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-20T20:09:11.544Z",
+      "seconds": 377,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 58161,
+      "newGames": 15373,
+      "duplicateGames": 40221,
+      "belowMinRank": 1063,
+      "tooOld": 1504,
+      "poolSize": 20000,
+      "poolTrimmed": 59367,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-20T23:40:36.320Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 58666,
+      "newGames": 12019,
+      "duplicateGames": 44198,
+      "belowMinRank": 1094,
+      "tooOld": 1355,
+      "poolSize": 20000,
+      "poolTrimmed": 58656,
+      "errors": {
+        "520": 2,
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-21T05:51:28.692Z",
+      "seconds": 375,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 58256,
+      "newGames": 15440,
+      "duplicateGames": 37042,
+      "belowMinRank": 919,
+      "tooOld": 4855,
+      "poolSize": 20000,
+      "poolTrimmed": 53472,
+      "errors": {
+        "525": 3
+      }
+    },
+    {
+      "startedAt": "2026-12-21T15:42:41.226Z",
+      "seconds": 376,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 56643,
+      "newGames": 18984,
+      "duplicateGames": 34936,
+      "belowMinRank": 798,
+      "tooOld": 1925,
+      "poolSize": 20000,
+      "poolTrimmed": 55189,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-21T23:05:47.488Z",
+      "seconds": 376,
+      "logsFetched": 2984,
+      "logsEmpty": 16,
+      "logsFailed": 0,
+      "rankedEntries": 56120,
+      "newGames": 20277,
+      "duplicateGames": 33611,
+      "belowMinRank": 785,
+      "tooOld": 1447,
+      "poolSize": 20000,
+      "poolTrimmed": 56678,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-22T03:57:47.498Z",
+      "seconds": 378,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57386,
+      "newGames": 14629,
+      "duplicateGames": 37487,
+      "belowMinRank": 648,
+      "tooOld": 4622,
+      "poolSize": 20000,
+      "poolTrimmed": 52638,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-22T11:44:50.926Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 56449,
+      "newGames": 16277,
+      "duplicateGames": 37246,
+      "belowMinRank": 663,
+      "tooOld": 2263,
+      "poolSize": 20000,
+      "poolTrimmed": 53945,
+      "errors": {
+        "525": 3
+      }
+    },
+    {
+      "startedAt": "2026-12-22T19:25:57.353Z",
+      "seconds": 376,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 55569,
+      "newGames": 19312,
+      "duplicateGames": 33756,
+      "belowMinRank": 595,
+      "tooOld": 1906,
+      "poolSize": 20000,
+      "poolTrimmed": 56206,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-23T00:32:50.031Z",
+      "seconds": 376,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 56623,
+      "newGames": 16422,
+      "duplicateGames": 34431,
+      "belowMinRank": 449,
+      "tooOld": 5321,
+      "poolSize": 20000,
+      "poolTrimmed": 52381,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-23T07:20:42.299Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57195,
+      "newGames": 19388,
+      "duplicateGames": 35024,
+      "belowMinRank": 396,
+      "tooOld": 2387,
+      "poolSize": 20000,
+      "poolTrimmed": 54695,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-23T15:51:29.829Z",
+      "seconds": 375,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 56216,
+      "newGames": 16951,
+      "duplicateGames": 36927,
+      "belowMinRank": 353,
+      "tooOld": 1985,
+      "poolSize": 20000,
+      "poolTrimmed": 55189,
+      "errors": {
+        "520": 3
+      }
+    },
+    {
+      "startedAt": "2026-12-23T21:22:37.882Z",
+      "seconds": 375,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 56019,
+      "newGames": 17755,
+      "duplicateGames": 36170,
+      "belowMinRank": 420,
+      "tooOld": 1674,
+      "poolSize": 20000,
+      "poolTrimmed": 55806,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-24T02:43:54.638Z",
+      "seconds": 377,
+      "logsFetched": 2996,
+      "logsEmpty": 0,
+      "logsFailed": 4,
+      "rankedEntries": 56156,
+      "newGames": 16035,
+      "duplicateGames": 35098,
+      "belowMinRank": 402,
+      "tooOld": 4621,
+      "poolSize": 20000,
+      "poolTrimmed": 52233,
+      "errors": {
+        "525": 4
+      }
+    },
+    {
+      "startedAt": "2026-12-24T10:37:10.343Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 56079,
+      "newGames": 18913,
+      "duplicateGames": 34820,
+      "belowMinRank": 366,
+      "tooOld": 1980,
+      "poolSize": 20000,
+      "poolTrimmed": 54305,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-24T17:48:57.645Z",
+      "seconds": 375,
+      "logsFetched": 2995,
+      "logsEmpty": 0,
+      "logsFailed": 5,
+      "rankedEntries": 54741,
+      "newGames": 16269,
+      "duplicateGames": 36599,
+      "belowMinRank": 316,
+      "tooOld": 1557,
+      "poolSize": 20000,
+      "poolTrimmed": 54622,
+      "errors": {
+        "520": 1,
+        "525": 4
+      }
+    },
+    {
+      "startedAt": "2026-12-24T23:02:49.290Z",
+      "seconds": 375,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 54510,
+      "newGames": 16356,
+      "duplicateGames": 36628,
+      "belowMinRank": 326,
+      "tooOld": 1200,
+      "poolSize": 20000,
+      "poolTrimmed": 54273,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-25T03:12:17.748Z",
+      "seconds": 376,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 55195,
+      "newGames": 12678,
+      "duplicateGames": 38604,
+      "belowMinRank": 309,
+      "tooOld": 3604,
+      "poolSize": 20000,
+      "poolTrimmed": 51177,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-25T10:45:23.578Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 54564,
+      "newGames": 16109,
+      "duplicateGames": 36457,
+      "belowMinRank": 366,
+      "tooOld": 1632,
+      "poolSize": 20000,
+      "poolTrimmed": 53493,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-25T17:49:51.358Z",
+      "seconds": 375,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 54570,
+      "newGames": 15938,
+      "duplicateGames": 36871,
+      "belowMinRank": 355,
+      "tooOld": 1406,
+      "poolSize": 20000,
+      "poolTrimmed": 55368,
+      "errors": {
+        "520": 1,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-25T23:01:49.989Z",
+      "seconds": 375,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 55361,
+      "newGames": 16666,
+      "duplicateGames": 37201,
+      "belowMinRank": 338,
+      "tooOld": 1156,
+      "poolSize": 20000,
+      "poolTrimmed": 55779,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-26T03:06:28.884Z",
+      "seconds": 375,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 56607,
+      "newGames": 13692,
+      "duplicateGames": 37902,
+      "belowMinRank": 301,
+      "tooOld": 4712,
+      "poolSize": 20000,
+      "poolTrimmed": 51230,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-26T10:15:05.045Z",
+      "seconds": 376,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 54730,
+      "newGames": 16683,
+      "duplicateGames": 35557,
+      "belowMinRank": 354,
+      "tooOld": 2136,
+      "poolSize": 20000,
+      "poolTrimmed": 52266,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-26T16:29:40.217Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 52814,
+      "newGames": 13744,
+      "duplicateGames": 36979,
+      "belowMinRank": 339,
+      "tooOld": 1752,
+      "poolSize": 20000,
+      "poolTrimmed": 52221,
+      "errors": {
+        "520": 1,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-26T20:57:38.267Z",
+      "seconds": 377,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 51379,
+      "newGames": 14299,
+      "duplicateGames": 35240,
+      "belowMinRank": 353,
+      "tooOld": 1487,
+      "poolSize": 20000,
+      "poolTrimmed": 51180,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-27T00:55:19.887Z",
+      "seconds": 385,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 52715,
+      "newGames": 14228,
+      "duplicateGames": 33495,
+      "belowMinRank": 288,
+      "tooOld": 4704,
+      "poolSize": 20000,
+      "poolTrimmed": 47331,
+      "errors": {
+        "520": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-27T07:21:43.607Z",
+      "seconds": 378,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 53164,
+      "newGames": 18271,
+      "duplicateGames": 32406,
+      "belowMinRank": 300,
+      "tooOld": 2187,
+      "poolSize": 20000,
+      "poolTrimmed": 50408,
+      "errors": {
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-27T15:26:08.713Z",
+      "seconds": 379,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 53782,
+      "newGames": 17830,
+      "duplicateGames": 33904,
+      "belowMinRank": 343,
+      "tooOld": 1705,
+      "poolSize": 20000,
+      "poolTrimmed": 52876,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-27T20:44:46.398Z",
+      "seconds": 376,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 54612,
+      "newGames": 17994,
+      "duplicateGames": 34886,
+      "belowMinRank": 341,
+      "tooOld": 1391,
+      "poolSize": 20000,
+      "poolTrimmed": 55771,
+      "errors": {
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-28T01:19:29.351Z",
+      "seconds": 376,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 55484,
+      "newGames": 16600,
+      "duplicateGames": 34946,
+      "belowMinRank": 325,
+      "tooOld": 3613,
+      "poolSize": 20000,
+      "poolTrimmed": 53206,
+      "errors": {
+        "520": 1,
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-28T09:56:04.444Z",
+      "seconds": 384,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 55638,
+      "newGames": 21818,
+      "duplicateGames": 31875,
+      "belowMinRank": 366,
+      "tooOld": 1579,
+      "poolSize": 20000,
+      "poolTrimmed": 56233,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-28T20:53:13.352Z",
+      "seconds": 377,
+      "logsFetched": 2999,
+      "logsEmpty": 1,
+      "logsFailed": 0,
+      "rankedEntries": 54930,
+      "newGames": 25645,
+      "duplicateGames": 27816,
+      "belowMinRank": 343,
+      "tooOld": 1126,
+      "poolSize": 20000,
+      "poolTrimmed": 60961,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-29T03:45:46.367Z",
+      "seconds": 376,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 56555,
+      "newGames": 22380,
+      "duplicateGames": 30652,
+      "belowMinRank": 306,
+      "tooOld": 3217,
+      "poolSize": 20000,
+      "poolTrimmed": 57534,
+      "errors": {
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-29T12:45:13.445Z",
+      "seconds": 402,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 56844,
+      "newGames": 20429,
+      "duplicateGames": 34664,
+      "belowMinRank": 312,
+      "tooOld": 1439,
+      "poolSize": 20000,
+      "poolTrimmed": 58987,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-29T20:50:57.476Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 56877,
+      "newGames": 22511,
+      "duplicateGames": 32935,
+      "belowMinRank": 306,
+      "tooOld": 1125,
+      "poolSize": 20000,
+      "poolTrimmed": 61793,
+      "errors": {
+        "520": 1,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-30T01:54:59.620Z",
+      "seconds": 386,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 57761,
+      "newGames": 17746,
+      "duplicateGames": 35324,
+      "belowMinRank": 255,
+      "tooOld": 4436,
+      "poolSize": 20000,
+      "poolTrimmed": 57666,
+      "errors": {
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-30T09:30:01.538Z",
+      "seconds": 382,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 58325,
+      "newGames": 21380,
+      "duplicateGames": 34819,
+      "belowMinRank": 291,
+      "tooOld": 1835,
+      "poolSize": 20000,
+      "poolTrimmed": 60842,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-30T17:44:41.750Z",
+      "seconds": 438,
+      "logsFetched": 2999,
+      "logsEmpty": 1,
+      "logsFailed": 0,
+      "rankedEntries": 57644,
+      "newGames": 19560,
+      "duplicateGames": 36252,
+      "belowMinRank": 275,
+      "tooOld": 1557,
+      "poolSize": 20000,
+      "poolTrimmed": 61774,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-30T23:44:33.915Z",
+      "seconds": 376,
+      "logsFetched": 2997,
+      "logsEmpty": 0,
+      "logsFailed": 3,
+      "rankedEntries": 57276,
+      "newGames": 20044,
+      "duplicateGames": 35864,
+      "belowMinRank": 217,
+      "tooOld": 1151,
+      "poolSize": 20000,
+      "poolTrimmed": 61900,
+      "errors": {
+        "520": 1,
+        "525": 2
+      }
+    },
+    {
+      "startedAt": "2026-12-31T06:44:07.435Z",
+      "seconds": 382,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 57412,
+      "newGames": 20457,
+      "duplicateGames": 32898,
+      "belowMinRank": 196,
+      "tooOld": 3861,
+      "poolSize": 20000,
+      "poolTrimmed": 58490,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2026-12-31T15:25:29.701Z",
+      "seconds": 481,
+      "logsFetched": 2712,
+      "logsEmpty": 10,
+      "logsFailed": 0,
+      "rankedEntries": 52973,
+      "newGames": 16094,
+      "duplicateGames": 35218,
+      "belowMinRank": 187,
+      "tooOld": 1474,
+      "poolSize": 20000,
+      "poolTrimmed": 58172,
+      "errors": {}
+    },
+    {
+      "startedAt": "2026-12-31T21:55:42.104Z",
+      "seconds": 434,
+      "logsFetched": 2997,
+      "logsEmpty": 2,
+      "logsFailed": 1,
+      "rankedEntries": 57840,
+      "newGames": 22463,
+      "duplicateGames": 33690,
+      "belowMinRank": 212,
+      "tooOld": 1475,
+      "poolSize": 20000,
+      "poolTrimmed": 63494,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2027-01-01T02:50:00.894Z",
+      "seconds": 457,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 58991,
+      "newGames": 15784,
+      "duplicateGames": 38209,
+      "belowMinRank": 222,
+      "tooOld": 4776,
+      "poolSize": 20000,
+      "poolTrimmed": 58642,
+      "errors": {
+        "525": 1
+      }
+    },
+    {
+      "startedAt": "2027-01-01T11:21:46.282Z",
+      "seconds": 388,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 57944,
+      "newGames": 18509,
+      "duplicateGames": 37164,
+      "belowMinRank": 227,
+      "tooOld": 2044,
+      "poolSize": 20000,
+      "poolTrimmed": 61447,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2027-01-01T19:59:11.740Z",
+      "seconds": 465,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57391,
+      "newGames": 21274,
+      "duplicateGames": 34278,
+      "belowMinRank": 264,
+      "tooOld": 1575,
+      "poolSize": 20000,
+      "poolTrimmed": 64682,
+      "errors": {}
+    },
+    {
+      "startedAt": "2027-01-02T01:16:17.377Z",
+      "seconds": 376,
+      "logsFetched": 3000,
+      "logsEmpty": 0,
+      "logsFailed": 0,
+      "rankedEntries": 57751,
+      "newGames": 17816,
+      "duplicateGames": 34002,
+      "belowMinRank": 243,
+      "tooOld": 5690,
+      "poolSize": 20000,
+      "poolTrimmed": 58184,
+      "errors": {}
+    },
+    {
+      "startedAt": "2027-01-02T07:53:17.922Z",
+      "seconds": 380,
+      "logsFetched": 2999,
+      "logsEmpty": 0,
+      "logsFailed": 1,
+      "rankedEntries": 58278,
+      "newGames": 18954,
+      "duplicateGames": 36457,
+      "belowMinRank": 296,
+      "tooOld": 2571,
+      "poolSize": 20000,
+      "poolTrimmed": 61026,
+      "errors": {
+        "520": 1
+      }
+    },
+    {
+      "startedAt": "2027-01-02T15:27:32.053Z",
+      "seconds": 383,
+      "logsFetched": 2998,
+      "logsEmpty": 0,
+      "logsFailed": 2,
+      "rankedEntries": 57827,
+      "newGames": 16498,
+      "duplicateGames": 38920,
+      "belowMinRank": 279,
+      "tooOld": 2130,
+      "poolSize": 20000,
+      "poolTrimmed": 62141,
+      "errors": {
+        "525": 2
+      }
+    }
+  ]
+}
